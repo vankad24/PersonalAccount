@@ -15,5 +15,6 @@ public class WelcomeMessage
 
         // печатаем в консоль
         Console.WriteLine(text);
+        Console.WriteLine("Баба жук приветствует вас!");
     }
 }
