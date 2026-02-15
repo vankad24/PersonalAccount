@@ -1,10 +1,7 @@
 ﻿using PersonalAccount.Domain;
 
 
-
-var msg = new WelcomeMessage();
-msg.Print();
-
+CurrentApplication.ShowLogo();
 
 while (true)
 {
