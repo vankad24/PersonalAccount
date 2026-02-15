@@ -8,10 +8,9 @@ COPY . .
 # Собираем
 RUN dotnet build PersonalAccount.sln
 RUN dotnet test PersonalAccount.sln
-RUN dotnet publish --output ./publish PersonalAccount.sln 
+RUN dotnet publish --output publish PersonalAccount.sln
 
 # Запускаем
-WORKDIR publish
-ENTRYPOINT ["dotnet", "PersonalAccount.Console.dll"]
+ENTRYPOINT ["dotnet", "publish/PersonalAccount.Console.dll"]
 
 
